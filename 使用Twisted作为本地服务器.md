@@ -1,6 +1,6 @@
 1. 安装Twisted，Windows下记得安装C++的编译环境和Windows SDK……
 
-> pip install Twisted
+> pip install Twisted[windows_platform] 
 
 2. 把以下内容保存成bat批处理：
 
