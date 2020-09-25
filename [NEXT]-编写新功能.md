@@ -85,13 +85,13 @@ Metadata = {
         '命令': [logic.bot_command, 0, [], 0, False, False, False],
     },
 
-    'preprocessors': {
+    'preprocessors': [
         [logic.preprocessor, 0, []],
-    },
+    ],
 
-    'postprocessors': {
+    'postprocessors': [
         [logic.postprocessor, 0, []],
-    },
+    ],
 }
 
 ```
