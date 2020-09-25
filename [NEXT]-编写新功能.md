@@ -112,4 +112,6 @@ Metadata = {
 
 ## 修改命令配置
 
-[未完成]每个命令的设置都会被存到 `Paarthurnax/settings/settings.json` 中，因为是个json而且老帕本身就是个HTTP服务器，所以可以通过浏览器访问 `http://base_url/admin` 来直接修改，这样就省去了我写跨平台UI的过程。
+每个命令的设置都会被存到 `Paarthurnax/settings/settings.json` 中，因为是个json而且老帕本身就是个HTTP服务器，所以可以通过浏览器访问 `http://base_url/admin` 来直接修改，这样就省去了我写跨平台UI的过程。
+
+虽然做成RESTful前后端分离看起来很棒，但是何必呢……炫耀你会用vue.js还是怎么的……
